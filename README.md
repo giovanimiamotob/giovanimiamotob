@@ -2,10 +2,10 @@
 <h2 align="center">Desenvolvedor Fullstack .NET</h2>
 
 <p align="center">
-  <a href="#">
+  <a href="https://www.linkedin.com/in/giovani-miamoto-8022483b3">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
-  <a href="#">
+  <a href="mailto:giovanimiamoto.dev@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge" alt="E-mail" />
   </a>
 </p>
