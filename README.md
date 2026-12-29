@@ -1,5 +1,4 @@
 <h1 align="center">Giovani Miamoto</h1>
-<h2 align="center">Fullstack .NET Developer</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/giovani-miamoto-8022483b3">
